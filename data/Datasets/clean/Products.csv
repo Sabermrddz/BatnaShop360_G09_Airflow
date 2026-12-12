@@ -1,0 +1,41 @@
+product_id,product_name,category,price
+P001,Smartphone,Electronics,2500
+P002,Laptop,Electronics,1200
+P003,Headphones,Electronics,22000
+P004,Smartwatch,Electronics,45000
+P005,Tablet,Electronics,22000
+P006,Bluetooth Speaker,Electronics,22000
+P007,Webcam,Electronics,8900
+P008,Monitor,Electronics,1800
+P009,Keyboard,Electronics,85000
+P010,Mouse,Electronics,5400
+P011,Coffee Maker,Home,45000
+P012,Vacuum Cleaner,Home,1200
+P013,Desk Lamp,Home,750
+P014,Air Fryer,Home,45000
+P015,Electric Kettle,Home,1800
+P016,Blender,Home,85000
+P017,Fan,Home,12500
+P018,Toaster,Home,45000
+P019,Iron,Home,12500
+P020,Storage Box,Home,45000
+P021,Jacket,Fashion,8900
+P022,Sweater,Fashion,750
+P023,Jeans,Fashion,85000
+P024,Sneakers,Fashion,750
+P025,Backpack,Fashion,45000
+P026,Scarf,Fashion,1800
+P027,Coat,Fashion,2500
+P028,Shirt,Fashion,85000
+P029,Handbag,Fashion,1200
+P030,Sportswear,Fashion,750
+P031,USB Cable,Accessories,8900
+P032,Power Bank,Accessories,85000
+P033,Phone Case,Accessories,5400
+P034,Charger,Accessories,12500
+P035,Notebook,Accessories,1200
+P036,Pen Set,Accessories,1800
+P037,Desk Mat,Accessories,22000
+P038,Water Bottle,Accessories,22000
+P039,Travel Mug,Accessories,3900
+P040,Laptop Stand,Accessories,12500

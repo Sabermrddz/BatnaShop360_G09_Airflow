@@ -1,0 +1,153 @@
+﻿customer_id,name,city,country,segment
+C0001,Customer 001,Biskra,Algeria,Individual
+C0002,Customer 002,Annaba,Algeria,Student
+C0003,Customer 003,Tizi Ouzou,Algeria,Student
+C0004,Customer 004,Sfax,Tunisia,Individual
+C0005,Customer 005,Algiers,ALG,Professional
+C0006,Customer 006,Annaba,Algeria,Corporate
+C0007,Customer 007,Tunis,Tunisia,Student
+C0008,Customer 008,Lyon,France,Individual
+C0009,Customer 009,,Algeria,Individual
+C0010,Customer 010,Sfax,Tunisia,Individual
+C0011,Customer 011,Sfax,Tunisia,Corporate
+C0012,Customer 012,Constantine,Algeria,Individual
+C0013,Customer 013,Batna,Algeria,Professional
+C0014,Customer 014,Setif,Algeria,
+C0015,Customer 015,Batna,Algeria,Professional
+C0016,Customer 016,Lyon,France,Professional
+C0017,Customer 017,Tunis,Tunisia,Professional
+C0018,Customer 018,Sfax,Tunisia,Student
+C0019,Customer 019,Biskra,Algeria,Individual
+C0020,Customer 020,Paris,France,Individual
+C0021,Customer 021,Batna,Algeria,Professional
+C0022,Customer 022,Tizi Ouzou,Algeria,Student
+C0023,Customer 023,Setif,Algeria,Professional
+C0024,Customer 024,Paris,France,Professional
+C0025,Customer 025,Oran,Algeria,Individual
+C0026,Customer 026,Batna,Algeria,Individual
+C0027,Customer 027,Batna,Algeria,Student
+C0028,Customer 028,Lyon,France,Professional
+C0029,Customer 029,Algiers,Algeria,Individual
+C0030,Customer 030,,Algeria,Professional
+C0031,Customer 031,Lyon,France,Student
+C0032,Customer 032,Algiers,Algeria,Student
+C0033,Customer 033,Paris,France,Individual
+C0034,Customer 034,Tunis,Tunisia,Individual
+C0035,Customer 035,Setif,Algeria,Professional
+C0036,Customer 036,Setif,Algeria,Professional
+C0037,Customer 037,Biskra,Algeria,Individual
+C0038,Customer 038,Constantine,Algeria,Individual
+C0039,Customer 039,Algiers,Algeria,Individual
+C0040,Customer 040,Tunis,Tunisia,Individual
+C0041,Customer 041,Setif,Algeria,Individual
+C0042,Customer 042,Tunis,Tunisia,Professional
+C0043,Customer 043,Paris,France,Individual
+C0044,Customer 044,Batna,Algeria,Individual
+C0045,Customer 045,Sfax,Tunisia,Individual
+C0046,Customer 046,Sfax,Tunisia,Professional
+C0047,Customer 047,Algiers,Algeria,Student
+C0048,Customer 048,Setif,Algeria,Professional
+C0049,Customer 049,Oran,Algeria,Individual
+C0050,Customer 050,Setif,Algeria,Professional
+C0051,Customer 051,Oran,Algeria,Individual
+C0052,Customer 052,Algiers,Algeria,Professional
+C0053,Customer 053,Oran,Algeria,Professional
+C0054,Customer 054,Batna,Algeria,Professional
+C0055,Customer 055,Paris,France,Professional
+C0056,Customer 056,Batna,Algeria,Corporate
+C0057,Customer 057,Biskra,Algeria,Student
+C0058,Customer 058,Lyon,France,Professional
+C0059,Customer 059,Annaba,Algeria,Individual
+C0060,Customer 060,Constantine,Algeria,Individual
+C0061,Customer 061,Sfax,Tunisia,Professional
+C0062,Customer 062,Oran,Algeria,Individual
+C0063,Customer 063,Sfax,Tunisia,Student
+C0064,Customer 064,Setif,Algeria,Individual
+C0065,Customer 065,Annaba,Algeria,Professional
+C0066,Customer 066,Constantine,Algeria,Corporate
+C0067,Customer 067,Tunis,Tunisia,Individual
+C0068,Customer 068,Algiers,Algeria,
+C0069,Customer 069,Tizi Ouzou,Algeria,Individual
+C0070,Customer 070,Tunis,Tunisia,Student
+C0071,Customer 071,Oran,Algeria,Corporate
+C0072,Customer 072,Batna,Algeria,Individual
+C0073,Customer 073,Algiers,Algeria,Individual
+C0074,Customer 074,Oran,Algeria,Student
+C0075,Customer 075,,Algeria,Student
+C0076,Customer 076,Constantine,Algeria,Individual
+C0077,Customer 077,Batna,Algeria,Professional
+C0078,Customer 078,Paris,France,Individual
+C0079,Customer 079,Tunis,Tunisia,Student
+C0080,Customer 080,Tizi Ouzou,Algeria,Student
+C0081,Customer 081,Tizi Ouzou,Algeria,Individual
+C0082,Customer 082,Tizi Ouzou,Algeria,Student
+C0083,Customer 083,Batna,Algeria,Student
+C0084,Customer 084,Biskra,Algeria,Individual
+C0085,Customer 085,Setif,Algeria,Professional
+C0086,Customer 086,Tunis,Tunisia,Student
+C0087,Customer 087,Setif,Algeria,Individual
+C0088,Customer 088,Annaba,Algeria,Student
+C0089,Customer 089,Algiers,Algeria,
+C0090,Customer 090,Tizi Ouzou,Algeria,Individual
+C0091,Customer 091,Tizi Ouzou,Algeria,Student
+C0092,Customer 092,Batna,algeria,Student
+C0093,Customer 093,Paris,France,Individual
+C0094,Customer 094,Tizi Ouzou,Algeria,Individual
+C0095,Customer 095,Paris,France,Individual
+C0096,Customer 096,Tizi Ouzou,Algeria,Professional
+C0097,Customer 097,Biskra,Algeria,Individual
+C0098,Customer 098,Constantine,Algeria,Student
+C0099,Customer 099,Constantine,Algeria,Individual
+C0100,Customer 100,Tizi Ouzou,Algeria,Individual
+C0101,Customer 101,Sfax,Tunisia,Student
+C0102,Customer 102,Tizi Ouzou,Algeria,Individual
+C0103,Customer 103,Algiers,Algeria,Individual
+C0104,Customer 104,Annaba,Algeria,Professional
+C0105,Customer 105,Algiers,Algeria,Individual
+C0106,Customer 106,Paris,France,Student
+C0107,Customer 107,Constantine,Algeria,Professional
+C0108,Customer 108,Constantine,Algeria,Individual
+C0109,Customer 109,Annaba,Algeria,Individual
+C0110,Customer 110,Tizi Ouzou,Algeria,Individual
+C0111,Customer 111,Tunis,Tunisia,Individual
+C0112,Customer 112,Annaba,Algeria,Corporate
+C0113,Customer 113,Biskra,Algeria,Individual
+C0114,Customer 114,Batna,Algeria,Professional
+C0115,Customer 115,Tunis,Tunisia,Professional
+C0116,Customer 116,Algiers,Algeria,Professional
+C0117,Customer 117,Oran,Algeria,Professional
+C0118,Customer 118,Sfax,Tunisia,Individual
+C0119,Customer 119,Constantine,Algeria,Individual
+C0120,Customer 120,,Algeria,Professional
+C0121,Customer 121,Oran,Algeria,Individual
+C0122,Customer 122,Oran,Algeria,Individual
+C0123,Customer 123,Setif,Algeria,Corporate
+C0124,Customer 124,Tunis,Tunisia,Professional
+C0125,Customer 125,Sfax,Tunisia,Corporate
+C0126,Customer 126,Setif,Algeria,Professional
+C0127,Customer 127,Oran,Algeria,Individual
+C0128,Customer 128,Biskra,Algeria,Individual
+C0129,Customer 129,Constantine,Algeria,Individual
+C0130,Customer 130,Paris,France,Professional
+C0131,Customer 131,Annaba,Algeria,Individual
+C0132,Customer 132,Lyon,France,Student
+C0133,Customer 133,Constantine,Algérie,Professional
+C0134,Customer 134,Oran,Algeria,Individual
+C0135,Customer 135,Setif,Algeria,Individual
+C0136,Customer 136,Paris,France,Individual
+C0137,Customer 137,Tizi Ouzou,Algeria,Corporate
+C0138,Customer 138,Biskra,Algeria,Individual
+C0139,Customer 139,Annaba,Algeria,Individual
+C0140,Customer 140,Tizi Ouzou,Algeria,Professional
+C0141,Customer 141,Algiers,Algeria,Student
+C0142,Customer 142,Annaba,Algeria,Professional
+C0143,Customer 143,Lyon,France,Individual
+C0144,Customer 144,Sfax,Tunisia,Individual
+C0145,Customer 145,Oran,Algeria,Professional
+C0146,Customer 146,Batna,Algeria,Student
+C0147,Customer 147,Lyon,France,Individual
+C0148,Customer 148,Oran,Algeria,Individual
+C0149,Customer 149,Annaba,Algeria,Individual
+C0150,Customer 150,Setif,Algeria,Student
+C0016,Customer 016,Lyon,France,Professional
+C0043,Customer 043,Paris,France,Individual
